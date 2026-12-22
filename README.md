@@ -1,41 +1,15 @@
 # 全球产业观察 · Industry Atlas
 
-**完整网站预览 · v0.1.0-preview.1 · 构建 v31**
+**v31 未完成预览版**　[打开网站](https://hxzzzzz.github.io/global-industry-atlas/)
 
-从世界 GDP 地图进入经济体，逐层查看产业、细分业务与经营指标。也可以搜索“中国 连锁快餐 门店”，切换年份，查看原表、统计范围与缺报说明。
+从地图选择经济体，切换年份，逐层查看产业与经营指标。可以先试试这几个 2024 年的例子。
 
-当前快照保留 v31 网站的全部运行文件。可探索 15 个重点经济体和 33 个领域，使用行业双榜、国际贸易、产业关联、地区与企业专题、报告来源、收藏、对比和数据下载。各领域深度、可用年份及授权范围不同。支持中英文与明暗主题。
+- [中国 · 重型卡车产量](https://hxzzzzz.github.io/global-industry-atlas/#p=world&axCo=CHN&axNode=x09p_oica_production&y=2024&axPoint=row%3Ad94a3e3ca192dfb5&lang=zh)
+- [日本 · 家庭寿司外食](https://hxzzzzz.github.io/global-industry-atlas/#p=world&axCo=JPN&axNode=x29p_fies_jp_dining_annual&y=2024&axPoint=row%3A4e77acf5f71c7ace&lang=zh)
+- [澳大利亚 · 外带餐饮](https://hxzzzzz.github.io/global-industry-atlas/#p=world&axCo=AUS&axNode=x29p_abs_aus_foodservice_annual&y=2024&axDims=%5B%5B%22adjustment%22%2C%2211%22%5D%5D&axPoint=row%3A4c44f5a4baa964e5&lang=zh)
 
-## 从私有仓库恢复
+网站仍在开发。部分行业、年份和地区缺少数据，缺报不代表零。网页使用 v31 界面和可公开的统计数据，研究专用数据、部分下载、API 与 MCP 仅在具备相应数据和权限的本机环境中使用。
 
-仓库包含前端、服务代码、89 份开放专业表及许可登记。全量运行需要本机授权数据。克隆仓库后，执行 `python3 -B restore.py "/已解压的完整预览目录"`，可使用 v31 完整预览 v1 或 v2。恢复只补足与清单指纹一致的文件，保留本版版权页脚。请勿对恢复后的目录强制添加被忽略的数据。
+[版权](COPYRIGHT.md) · [许可](LICENSE) · [数据来源与使用条件](DATA_LICENSE.md) · [第三方声明](THIRD_PARTY_NOTICES.md) · [隐私](PRIVACY.md)
 
-[版权](COPYRIGHT.md) · [许可](LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md) · [数据许可](DATA_LICENSE.md) · [条款](TERMS_OF_USE.md) · [免责声明](DISCLAIMER.md) · [隐私](PRIVACY.md)
-
-## 快速启动
-
-使用已获授权的同版完整包，先解压，在本目录运行以下命令。仅需 Python 标准库，本机验证环境为 Python 3.9.6。
-
-```sh
-python3 -B atlas.py --port 8765
-```
-
-在浏览器打开 [本机首页](http://127.0.0.1:8765/)，按 Ctrl+C 关闭。启动前自动核验 2,503 个运行文件的大小及 SHA-256。端口占用时可更换端口。收藏与设置保存在原浏览器对应站点中。
-
-- [API 说明](http://127.0.0.1:8765/openapi.json)提供 37 个操作。例如 [2024 年产业深度](http://127.0.0.1:8765/api/v1/industry_depth?year=2024) 的最高等级仅描述达到该深度的具体分支。
-- 本机 MCP 客户端可使用标准输入输出方式运行 `python3 -B atlas.py --mcp`。配置客户端时将 atlas.py 改成绝对路径。
-- 仅检查文件可运行 `python3 -B atlas.py --verify`。核验失败时应取回对应版本的完整包，避免混用不同年份或构建的文件。
-
-## 数据与版本边界
-
-本机完整包包含 2,459 个站点文件、40 个 Python 运行模块、两份辅助表及两份字典。不同版本目录是当前服务所需的依赖。页面依赖外部机构的链接需联网访问。预览未提供在线托管、自动更新或数据采集环境。
-
-数据保留各来源的使用条件。部分表限本机研究，另有仅提供来源链接的条目。请勿公开完整包、对外代理本机端口或将受限数据转发给第三方。© 2026 hxzzzzz。保留所有权利，仅授权本机评估。默认 Git 规则排除数据，单独取得代码后需配套同版授权数据才能运行。
-
-## 版本记录
-
-- 2026-12-17 · v0.1.0-preview.1 · v31 全站运行快照，保留原始页面和数据，新增启动校验。后续按完整构建更新，分别记录代码版本、数据修订与已知限制。
-
-反馈时请提供构建版本、经济体、行业、年份和复现步骤。请勿附带本机路径、受限数据或个人信息。
-
-提交前执行 `python3 -B check_release.py --index`。未审查的新文件和受限数据不得进入索引。
+© 2026 hxzzzzz · 保留所有权利。
