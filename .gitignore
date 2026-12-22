@@ -329,3 +329,13 @@
 !/website/local_v7/service.py
 !/website/local_v8/service.py
 !/website/local_v9/service.py
+
+# Static GitHub Pages site. Keep source datasets outside this allowlist.
+!/index.html
+!/atlas-pages/README.md
+!/atlas-pages/map-license.txt
+!/atlas-pages/pages.css
+!/atlas-pages/pages.js
+!/atlas-pages/public-summary.js
+!/atlas-pages/style.css
+!/atlas-pages/world-drawing.js
